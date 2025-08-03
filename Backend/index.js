@@ -11,7 +11,7 @@ import PublicRoutes from './routes/Public.js'
 
 dotenv.config()
 
-const PORT=process.env.PORT || 4000
+const PORT=process.env.PORT || 5000
 const app=express()
 DBCon()
 app.use(express.json())
